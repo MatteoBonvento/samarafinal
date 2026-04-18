@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  ::selection {
+    background: #7B45D4;
+    color: #fff;
+  }
+
+  ::-webkit-scrollbar { width: 5px; }
+  ::-webkit-scrollbar-track { background: #f5f0ff; }
+  ::-webkit-scrollbar-thumb { background: #9B6EE8; border-radius: 3px; }
+}
+
+@layer utilities {
+  .clip-hero {
+    clip-path: ellipse(90% 100% at 50% 0%);
+  }
+}
